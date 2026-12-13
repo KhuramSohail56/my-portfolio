@@ -3,7 +3,7 @@
    ============================================================ */
 
 const typedEl  = document.getElementById('typed-text');
-const words    = ['Aspiring Software Engineer','DSA Enthusiast','ML Explorer','C++ & Java Developer','Python Programmer'];
+const words    = ['Software Engineering Student','Generative & Agentic AI Developer','DSA Enthusiast','C++ & Java Developer','Python Programmer'];
 let wordIndex  = 0, charIndex = 0, isDeleting = false;
 
 function type() {
@@ -151,28 +151,28 @@ if (aiChatClose && aiChatContainer) {
 
 const aiKnowledgeBase = [
   {
-    keywords: ['project', 'projects', 'work', 'grocery', 'inventory'],
-    response: "Khurram has built 3 key projects: <br>1. <strong>Grocery Store Manager</strong> (JavaFX, OOP, smart billing).<br>2. <strong>Inventory Track Pro</strong> (C++ High-performance application using Stacks, BST, Hash Tables).<br>3. <strong>Grocery Store Management System</strong> (C++ Console application with full File Handling CRUD features)."
+    keywords: ['project', 'projects', 'work', 'grocery', 'inventory', 'safar', 'studylens'],
+    response: "Khurram has built key semester & AI projects: <br>1. <strong>Grocery Store Manager</strong> (JavaFX, OOP, smart billing).<br>2. <strong>Inventory Track Pro</strong> (C++ High-performance application using Stacks, BST, Hash Tables).<br>3. <strong>Grocery Store Management System</strong> (C++ Console application with File Handling CRUD).<br>4. <strong>SAFAR & StudyLens AI</strong> (Multi-agent Python/Streamlit AI apps)."
   },
   {
     keywords: ['skill', 'skills', 'languages', 'code', 'coding', 'python', 'cpp', 'c++'],
-    response: "Khurram's technical expertise includes: <strong>C++ (85%)</strong>, <strong>HTML/CSS (90%)</strong>, <strong>OOP (85%)</strong>, <strong>Python (80%)</strong>, <strong>Java (75%)</strong>, Data Structures (DSA), and Machine Learning."
+    response: "Khurram's technical expertise includes: <strong>HTML/CSS (90%)</strong>, <strong>C++ (85%)</strong>, <strong>Generative & Agentic AI (85%)</strong>, <strong>OOP (85%)</strong>, <strong>Python (80%)</strong>, <strong>DSA (78%)</strong>, and <strong>Java (75%)</strong>."
   },
   {
     keywords: ['education', 'university', 'uet', 'taxila', 'degree', 'semester'],
-    response: "Khurram is currently a Software Engineering student at <strong>UET Taxila (Session 2024 - 2028)</strong>. He is currently in his 4th semester expanding his knowledge graph."
+    response: "Khurram is currently pursuing a BS in Software Engineering at <strong>UET Taxila (Session 2024 - 2028)</strong>, currently in his 5th semester."
   },
   {
-    keywords: ['certificate', 'certificates', 'certified', 'coursera'],
-    response: "Khurram holds 12 professional credentials including <strong>Stanford's Machine Learning</strong> (Coursera), Google's Crash Course on Python, IBM CyberSecurity, and multiple tech badges from SoloLearn."
+    keywords: ['certificate', 'certificates', 'certified', 'coursera', 'pak angels', 'ai'],
+    response: "Khurram holds 13+ verified credentials, highlighted by the <strong>Generative & Agentic AI Application Developer Certificate (Top Performer)</strong> from Pak Angels & Aspire Pakistan, alongside certifications from Stanford (ML), Google (Python & Git), IBM, and SoloLearn."
   },
   {
     keywords: ['contact', 'email', 'phone', 'whatsapp', 'hire', 'linkedin'],
-    response: "You can reach out to Khurram via the contact form on this website or directly via email. Connect with him on his <a href='https://www.linkedin.com/in/khurram-sohail-34046832a/' target='_blank' style='color:#21e6e6; text-decoration:underline;'>LinkedIn profile</a>!"
+    response: "You can reach out to Khurram via the contact form on this website or connect with him on his <a href='https://www.linkedin.com/in/khurram-sohail-34046832a/' target='_blank' style='color:#21e6e6; text-decoration:underline;'>LinkedIn profile</a>!"
   },
   {
-    keywords: ['about', 'who are you', 'khurram', 'sohail'],
-    response: "Khurram Sohail is a Software Engineering student, Microsoft Learn Student Ambassador (MLSA), and active contributor at SoftDesk, GDSC, and YPDC."
+    keywords: ['experience', 'internship', 'intern', 'about', 'who are you', 'khurram', 'sohail'],
+    response: "Khurram Sohail is a 5th-semester Software Engineering student at UET Taxila, Top Performer in Pak Angels Generative & Agentic AI Cohort 11, former Frontend & Java Development Intern (SyntecxHub & Oasis Infobyte), and Team Operations Officer at YPDC."
   }
 ];
 
@@ -183,7 +183,7 @@ function getBotResponse(input) {
       return item.response;
     }
   }
-  return "Interesting question! I am customized to answer about Khurram's projects, skills, certifications, and academic background. Try asking about his 'Projects' or 'Skills'!";
+  return "Interesting question! I am customized to answer about Khurram's projects, skills, certificates, experience, and academic background. Try asking about his 'Experience' or 'Projects'!";
 }
 
 function appendMessage(text, sender) {
