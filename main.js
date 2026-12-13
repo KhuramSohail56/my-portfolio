@@ -1,6 +1,4 @@
-/* ============================================================
-   KHURRAM SOHAIL PORTFOLIO — MAIN.JS (FINAL VERSION WITH AI)
-   ============================================================ */
+
 
 const typedEl  = document.getElementById('typed-text');
 const words    = ['Software Engineering Student','Generative & Agentic AI Developer','DSA Enthusiast','C++ & Java Developer','Python Programmer'];
