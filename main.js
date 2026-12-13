@@ -151,8 +151,8 @@ if (aiChatClose && aiChatContainer) {
 
 const aiKnowledgeBase = [
   {
-    keywords: ['project', 'projects', 'work', 'grocery', 'inventory', 'safar', 'studylens'],
-    response: "Khurram has built key semester & AI projects: <br>1. <strong>Grocery Store Manager</strong> (JavaFX, OOP, smart billing).<br>2. <strong>Inventory Track Pro</strong> (C++ High-performance application using Stacks, BST, Hash Tables).<br>3. <strong>Grocery Store Management System</strong> (C++ Console application with File Handling CRUD).<br>4. <strong>SAFAR & StudyLens AI</strong> (Multi-agent Python/Streamlit AI apps)."
+    keywords: ['project', 'projects', 'work', 'grocery', 'inventory', 'blood', 'dbms', 'safar', 'studylens'],
+    response: "Khurram has built 4 key semester & AI projects: <br>1. <strong>Grocery Store Manager</strong> (JavaFX, OOP, smart billing).<br>2. <strong>Inventory Track Pro</strong> (C++ DSA using Stacks, BST, Hash Tables).<br>3. <strong>Grocery Store Management System</strong> (C++ Console CRUD).<br>4. <strong>Blood Bank Management System</strong> (4th-sem DBMS project using Python Flask & Oracle SQL)."
   },
   {
     keywords: ['skill', 'skills', 'languages', 'code', 'coding', 'python', 'cpp', 'c++'],
